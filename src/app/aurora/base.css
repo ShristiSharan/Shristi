@@ -1,0 +1,3 @@
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #050812; font-family: 'DM Sans', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+*, *::before, *::after { box-sizing: border-box; }
